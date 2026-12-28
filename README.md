@@ -15,6 +15,14 @@ It contains the basic setup as well as some example code on how to
 - define and access the plugin settings
 - set up a scheduled task to continuously poll metric values
 
+## Platforms
+
+Without further information, the marketplace shows a plugin as made for Windows, and lets users on Linux try it. Tell
+where your plugin runs in `mobro_plugin_config.json`:
+
+- `"platforms": ["windows", "linux"]` once you have tested it on both. One .zip file works for both.
+- `"platforms": ["windows"]` if it can't run on Linux, e.g. because it uses Windows Forms or another Windows program.
+
 ## Publish
 
 ### CLI
